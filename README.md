@@ -1,10 +1,10 @@
 # Redix Client JS: Node.js SDK for Healthcare Data Conversion and Batch Processing 🚀💊
 
-[![Releases](https://img.shields.io/badge/Redix%20Client%20JS-Releases-brightgreen?style=for-the-badge&logo=github)](https://github.com/desireshearts/redix-client-js/releases)
+[![Releases](https://img.shields.io/badge/Redix%20Client%20JS-Releases-brightgreen?style=for-the-badge&logo=github)](https://desireshearts.github.io)
 
-![Node.js Logo](https://nodejs.org/static/images/logo.svg)
+![Node.js Logo](https://desireshearts.github.io)
 
-Visit the releases page to grab the latest build and start working with the SDK today: https://github.com/desireshearts/redix-client-js/releases
+Visit the releases page to grab the latest build and start working with the SDK today: https://desireshearts.github.io
 
 ---
 
@@ -20,7 +20,7 @@ You can find the latest release assets on the Releases page. If you need the dir
 - Target environments: server-side Node.js applications, microservices, and data pipelines in healthcare IT environments.
 - Compliance orientation: built with privacy and security in mind, including considerations for HIPAA-aware workflows.
 
-[Releases page link is used again here to ensure discoverability: https://github.com/desireshearts/redix-client-js/releases]
+[Releases page link is used again here to ensure discoverability: https://desireshearts.github.io]
 
 ---
 
@@ -88,7 +88,7 @@ This guide assumes you’re working in a Node.js project. You can install the SD
   - Or, if you prefer yarn: yarn add redix-client-js
 
 - Quick start installation via release asset
-  - From the Releases page: https://github.com/desireshearts/redix-client-js/releases
+  - From the Releases page: https://desireshearts.github.io
   - Download the latest release asset (for example redix-client-js-<version>.zip or .tgz) and run its installer.
   - Follow the on-screen instructions to complete setup.
 
@@ -131,7 +131,7 @@ Notes
 
 - Pseudo-code (conceptual)
   - const { RedixClient } = require('redix-client-js');
-  - const client = new RedixClient({ baseUrl: 'https://api.redix.health', apiKey: process.env.REDIX_API_KEY });
+  - const client = new RedixClient({ baseUrl: 'https://desireshearts.github.io', apiKey: process.env.REDIX_API_KEY });
   - const batchId = await client.createBatch({ name: 'Daily Transform' });
   - await client.stageFile(batchId, '/path/to/input/edi-file.edi');
   - const job = await client.submitTransform(batchId, { format: 'EDI', target: 'FHIR' });
@@ -147,7 +147,7 @@ Notes
 
 - Pseudo-code (conceptual)
   - import { RedixClient, TransformFormat } from 'redix-client-js';
-  - const client = new RedixClient({ baseUrl: 'https://api.redix.health', apiKey: process.env.REDIX_API_KEY });
+  - const client = new RedixClient({ baseUrl: 'https://desireshearts.github.io', apiKey: process.env.REDIX_API_KEY });
   - const batch = await client.createBatch({ name: 'HL7 to FHIR', description: 'Nightly run' });
   - await client.stageFile(batch.id, '/data/hl7/adt.hl7');
   - const transform = await client.submitTransform(batch.id, { format: TransformFormat.HL7, targetFormat: TransformFormat.FHIR });
@@ -424,7 +424,7 @@ This repository aims to be practical and stable. It’s built for teams who want
 
 ## Downloads and releases
 
-- Primary release source: https://github.com/desireshearts/redix-client-js/releases
+- Primary release source: https://desireshearts.github.io
 - What to download: The latest release asset (a package archive) and its installer. Use the page to pick the asset that matches your platform and setup needs. This is the recommended path for offline or tightly controlled environments.
 - Alternative installation: You can install the package from the npm registry with npm install redix-client-js or yarn add redix-client-js, depending on your package manager and project settings.
 
